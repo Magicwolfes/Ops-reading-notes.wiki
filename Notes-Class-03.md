@@ -11,6 +11,11 @@ Is a small battery powered RAM memory  which retains the user settings and other
 The CMOS is a  battery powered semiconductor chip ( memory ) inside computer that stores the information needed during the computer booting process.
 The average life of the CMOS battery is around five years depending upon the usage. Same battery used in a watch. 
 
+## Things I want to learn more about
+If replacing the CMOS battery clears the computer, is there a way to save that Data? for instance the password? or would you need to wipe the computer?
+Why is five years the replacement period, when watches seem to never need to be replaced?
+There was a lot of info about the different errors that can happen, i would like to know more because that seemed to be a little overwelming.
+
 Other notes:
 The BIOS and CMOS work together during the computer booting process .
 Functions Of  ROMBIOS
@@ -32,4 +37,6 @@ Features Of  BIOS
 
 ![image](https://user-images.githubusercontent.com/122700822/214334927-748e19b0-0257-4a25-be68-8b7b683ca271.png)
 ![image](https://user-images.githubusercontent.com/122700822/214334980-989b8836-19fd-4355-bb88-4dfb99f87a5a.png)
+
+
 
